@@ -1,0 +1,31 @@
+[2026-05-08 21:18:57.473978] Started organizing directory: /Users/ompradipchougule/Downloads
+[2026-05-08 21:18:57.547333] Moved LMS.pdf to Documents
+[2026-05-08 21:18:57.548125] Moved Population-Growth-and-Its-Impact-on-Public-Health-in-India.pptx.pptx to Documents
+[2026-05-08 21:18:57.548814] Moved IdeaPresentation.pdf to Documents
+[2026-05-08 21:18:57.549287] Moved B82_Exp_1.pdf to Documents
+[2026-05-08 21:18:57.549701] Moved Population Growth & Healthcare in India final - Google Slides.pdf to Documents
+[2026-05-08 21:18:57.550121] Moved payment-receipt_prime-ai.pdf to Documents
+[2026-05-08 21:18:57.550640] Moved .DS_Store to Others
+[2026-05-08 21:18:57.551395] Moved B82_Exp_2_possion .pdf to Documents
+[2026-05-08 21:18:57.551928] Moved Diploma.pdf to Documents
+[2026-05-08 21:18:57.552397] Moved DOC-20250906-WA0053..pdf to Documents
+[2026-05-08 21:18:57.553098] Moved .localized to Others
+[2026-05-08 21:18:57.553592] Moved Resume (1).pdf to Documents
+[2026-05-08 21:18:57.554041] Moved Population-Growth-and-Its-Impact-on-Public-Health-in-India.pptx.key to Others
+[2026-05-08 21:18:57.554590] Moved WhatsApp Image 2025-08-11 at 20.27.34.jpeg to Images
+[2026-05-08 21:18:57.554952] Moved Indias-Demographic-Transition-Healthcare-Challenges-and-Solutions.pdf to Documents
+[2026-05-08 21:18:57.555402] Moved Indias-Demographic-Transition-Healthcare-Challenges-and-Solutions.pptx.pptx to Documents
+[2026-05-08 21:18:57.555804] Moved 67e7bccc078a3.pdf to Documents
+[2026-05-08 21:18:57.556146] Moved B82_Exp_3 .pdf to Documents
+[2026-05-08 21:18:57.556573] Moved (23-31)Sign Langauge and Gesture Recognition for Deaf People1 (1).pdf to Documents
+[2026-05-08 21:18:57.556975] Moved research_flowchart.png to Images
+[2026-05-08 21:18:57.557376] Moved ojsadmin,+48.pdf to Documents
+[2026-05-08 21:18:57.557734] Moved pan.pdf to Documents
+[2026-05-08 21:18:57.558095] Moved Exp_8 - Colab.pdf to Documents
+[2026-05-08 21:18:57.558509] Moved CAP.pdf to Documents
+[2026-05-08 21:18:57.559324] Moved 5th.pdf to Documents
+[2026-05-08 21:18:57.559941] Moved Indias-Demographic-Transition-Healthcare-Challenges-and-Solutions.pptx.pdf to Documents
+[2026-05-08 21:18:57.560405] Moved emotion.pdf to Documents
+[2026-05-08 21:18:57.560800] Moved Indias-Demographic-Transition-Healthcare-Challenges-and-Solutions.pptx to Documents
+[2026-05-08 21:18:57.561142] Moved 5_6_th.pdf to Documents
+[2026-05-08 21:18:57.929575] Duplicate found: /Users/ompradipchougule/Downloads/Sublime Text.app/Contents/MacOS/Lib/python3/certifi/py.typed is identical to /Users/ompradipchougule/Downloads/Others/.localized
